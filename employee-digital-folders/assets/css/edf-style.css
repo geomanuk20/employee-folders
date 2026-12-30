@@ -1,0 +1,103 @@
+.edf-breadcrumbs {
+	margin: 12px 0 18px;
+	padding: 10px 14px;
+	background: #f6f7f7;
+	border: 1px solid #dcdcde;
+	border-radius: 4px;
+	font-size: 14px;
+}
+
+.edf-breadcrumbs a {
+	text-decoration: none;
+	font-weight: 500;
+}
+
+.edf-sep {
+	margin: 0 6px;
+	color: #787c82;
+}
+
+.edf-grid {
+	display: grid;
+	grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+	gap: 16px;
+	margin-bottom: 24px;
+}
+
+.edf-card {
+	background: #fff;
+	border: 1px solid #dcdcde;
+	border-radius: 4px;
+	padding: 16px 20px;
+}
+
+.edf-card h2 {
+	margin-top: 0;
+}
+
+.edf-section-title {
+	margin-top: 28px;
+}
+
+.edf-portal {
+	background: #fff;
+	border: 1px solid #e2e4e7;
+	border-radius: 6px;
+	padding: 20px;
+}
+
+.edf-portal-section {
+	margin-top: 18px;
+}
+
+.edf-list {
+	list-style: none;
+	margin: 0;
+	padding: 0;
+}
+
+.edf-list li {
+	display: flex;
+	align-items: center;
+	justify-content: space-between;
+	padding: 10px 12px;
+	border-bottom: 1px solid #f0f0f1;
+}
+
+.edf-list li:last-child {
+	border-bottom: none;
+}
+
+.edf-badge {
+	display: inline-block;
+	padding: 2px 8px;
+	font-size: 12px;
+	background: #eef4ff;
+	color: #1d4ed8;
+	border-radius: 999px;
+}
+
+.edf-btn {
+	display: inline-block;
+	padding: 6px 12px;
+	background: #2271b1;
+	color: #fff;
+	text-decoration: none;
+	border-radius: 4px;
+	font-size: 13px;
+}
+
+.edf-btn:hover {
+	background: #135e96;
+	color: #fff;
+}
+
+.edf-muted {
+	color: #646970;
+}
+
+.edf-portal-notice {
+	padding: 14px 16px;
+	background: #fff8e5;
+	border-left: 4px solid #dba617;
+}

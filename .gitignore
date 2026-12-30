@@ -1,0 +1,6 @@
+node_modules/
+wordpress/
+mern-sql-storage/client/dist/
+.DS_Store
+*.log
+.env
